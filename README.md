@@ -57,6 +57,10 @@ The Print Doctor model, print profile and full symptom → fix guide are on Make
 
 Open an issue with your printer, filament, the Tuner report and a photo of the plate. Reports where the advice made things worse are the most useful.
 
+## License
+
+Code released under the [MIT License](LICENSE). The ACwing name and logo are excluded.
+
 ---
 
-© ACwing — Print Doctor
+© 2026 Andrea Cirillo (ACwing) — Print Doctor
