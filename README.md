@@ -49,6 +49,10 @@ These values are a starting point, not a recipe: measure your own plate.
 
 - `index.html`: the whole tool (HTML, CSS and JavaScript in one file, logo embedded). Save it and open it locally to use it offline; the fonts fall back to system fonts without a connection.
 
+## Full guide
+
+[GUIDE.md](GUIDE.md): every zone, every symptom, likely cause, the exact Bambu Studio setting and what not to touch.
+
 ## Get the plate
 
 The Print Doctor model, print profile and full symptom → fix guide are on MakerWorld (link coming with the release).
